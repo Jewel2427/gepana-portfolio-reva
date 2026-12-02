@@ -1,5 +1,10 @@
-# Jewel Mae Grace V. Gepana: Portfolio (REVA)
+# Jewel Mae Grace V. Gepana: Real Estate Virtual Assistant
 
-Portfolio website of Jewel Mae Grace V. Gepana.
+One-page portfolio website (soft & minimal design, blush + sage palette).
+
+- `index.html`: the page (About, Services, Experience, Contact)
+- `style.css`: design and layout
+- `script.js`: fade-in and menu highlight
+- `assets/img/`: photos and icon
 
 Environment files (`.env`) are kept private and are never uploaded to this repository.
