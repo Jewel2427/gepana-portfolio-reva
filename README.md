@@ -1,6 +1,6 @@
 # Jewel Mae Grace V. Gepana: Real Estate Virtual Assistant
 
-One-page portfolio website (soft & minimal design, blush + sage palette).
+One-page portfolio website (soft & minimal design, blush + blue palette).
 
 - `index.html`: the page (About, Services, Experience, Contact)
 - `style.css`: design and layout
