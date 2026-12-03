@@ -1,4 +1,4 @@
-# Jewel Mae Grace V. Gepana: Real Estate Virtual Assistant
+# Jewel Mae Grace Gepana: Real Estate Virtual Assistant
 
 One-page portfolio website (soft & minimal design, coastal palette: Deep Ocean #18364A, Coastal Blue #739DA6, Sea Glass #A9C6BE, Sea Mist #E5E9E5, Warm Ivory #F7F4EC, Coastal Sand #C9AD8D).
 

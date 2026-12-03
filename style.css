@@ -166,9 +166,9 @@ main { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
 }
 .strip-item { display: flex; flex-direction: column; gap: 2px; }
 .strip-label { font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--sand); }
-.strip-sign { flex-direction: row; align-items: center; gap: 18px; }
-.signature { font-family: "Great Vibes", cursive; font-size: 30px; color: var(--seaglass); white-space: nowrap; line-height: 1; }
-.strip-note { font-size: 14px; color: #C9D6DA; padding-left: 18px; border-left: 1px solid rgba(201, 173, 141, 0.35); }
+.strip-sign { align-items: flex-start; gap: 6px; }
+.signature { font-family: "Great Vibes", cursive; font-size: 30px; color: var(--seaglass); white-space: nowrap; line-height: 1.1; }
+.strip-note { font-size: 14px; color: #C9D6DA; }
 @media (prefers-reduced-motion: reduce) { .hero-badge svg { animation: none; } }
 
 /* ABOUT */
