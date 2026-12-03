@@ -28,3 +28,19 @@ function setActive() {
 }
 window.addEventListener('scroll', setActive, { passive: true });
 setActive();
+
+// Light / dark switch (choice is remembered on this device)
+const root = document.documentElement;
+const toggle = document.querySelector('.theme-toggle');
+const themeMeta = document.querySelector('meta[name="theme-color"]');
+function applyTheme(light) {
+  if (light) root.setAttribute('data-theme', 'light'); else root.removeAttribute('data-theme');
+  themeMeta.setAttribute('content', light ? '#F7F4EC' : '#07131B');
+  toggle.setAttribute('aria-label', light ? 'Switch to dark version' : 'Switch to light version');
+}
+applyTheme(root.getAttribute('data-theme') === 'light');
+toggle.addEventListener('click', () => {
+  const light = root.getAttribute('data-theme') !== 'light';
+  applyTheme(light);
+  try { localStorage.setItem('theme', light ? 'light' : 'dark'); } catch (e) {}
+});
