@@ -185,6 +185,12 @@ main { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
   font-size: 14px; font-weight: 600;
 }
 .card-title + .chips { margin-top: 0; }
+.tool-group + .tool-group { margin-top: 16px; }
+.tool-label {
+  margin: 0 0 8px; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--sand-deep);
+}
+.tool-group .chips { margin-top: 0; }
 
 /* SERVICES (full-width Sea Mist band) */
 #services {
