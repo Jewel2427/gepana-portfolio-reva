@@ -235,6 +235,33 @@ main { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
 .edu img { width: 72px; height: 72px; object-fit: contain; flex-shrink: 0; }
 .edu .muted { font-size: 15px; margin-top: 10px; }
 
+/* RESUME */
+.resume-card { display: grid; grid-template-columns: 300px 1fr; gap: 36px; align-items: center; }
+.resume-preview {
+  display: block; border-radius: 12px; overflow: hidden;
+  border: 1px solid var(--line); box-shadow: 0 14px 34px rgba(24, 54, 74, 0.12);
+  transition: transform .2s;
+}
+.resume-preview:hover { transform: translateY(-4px); }
+.resume-preview img { width: 100%; height: auto; }
+.resume-info h3 { font-size: 26px; margin-bottom: 10px; }
+.resume-points { list-style: none; margin: 18px 0 0; padding: 0; }
+.resume-points li { position: relative; padding-left: 26px; margin-bottom: 8px; }
+.resume-points li::before {
+  content: ""; position: absolute; left: 4px; top: .62em;
+  width: 9px; height: 9px; border-radius: 50%; background: var(--coastal);
+}
+.resume-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.btn {
+  display: inline-block; padding: 13px 24px; border-radius: 999px;
+  font-weight: 700; text-decoration: none; transition: transform .2s, background .2s, color .2s;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn-primary { background: var(--coastal); color: var(--ocean); }
+.btn-primary:hover { background: var(--ocean); color: var(--ivory); }
+.btn-soft { background: transparent; color: var(--ocean); border: 1.5px solid var(--sand); }
+.btn-soft:hover { background: var(--sand-soft); }
+
 /* CONTACT */
 .contact {
   text-align: center; padding: 48px 28px;
@@ -294,12 +321,14 @@ main { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
   .about-grid { grid-template-columns: 1fr; }
   .about-photo { max-height: 360px; }
   .contact-links { grid-template-columns: 1fr; }
+  .resume-card { grid-template-columns: 1fr; gap: 24px; }
+  .resume-preview { max-width: 300px; margin: 0 auto; }
   .section { padding-top: 56px; }
   #services { padding-bottom: 56px; }
 }
 @media (max-width: 560px) {
   .service-grid { grid-template-columns: 1fr; }
-  .nav-links li:nth-child(3) { display: none; }
+  .nav-links li:nth-child(2), .nav-links li:nth-child(3) { display: none; }
   .card { padding: 22px; }
   .edu { flex-direction: column; }
 }
