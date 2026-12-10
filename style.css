@@ -460,3 +460,61 @@ a.contact-row:hover { border-color: var(--seaglass); }
   .planet-cta { width: 420px; height: 420px; right: -220px; bottom: -300px; }
   .planet-hero { width: 600px; height: 600px; right: -380px; bottom: -480px; }
 }
+
+/* PHOTO HERO: the house photo fills the hero, copy sits over the night sky */
+.hero-photo {
+  min-height: min(86vh, 760px); display: flex; align-items: center;
+  padding: 90px 0 70px; isolation: isolate;
+  /* the photo is a night scene, so the hero keeps light text in both versions */
+  --text: #F7F4EC; --muted: #C3D2D4;
+  --line-strong: rgba(229, 233, 229, 0.32);
+  color: var(--text);
+}
+.hero-photo .hero-inner { width: 100%; grid-template-columns: 1fr auto; align-items: end; }
+.hero-bg { position: absolute; inset: 0; z-index: -1; }
+.hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 72% 55%; }
+.hero-bg::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(90deg, rgba(7, 19, 27, 0.94) 0%, rgba(7, 19, 27, 0.78) 32%, rgba(7, 19, 27, 0.2) 62%, rgba(7, 19, 27, 0) 80%),
+    linear-gradient(180deg, rgba(7, 19, 27, 0.35) 0%, transparent 22%, transparent 72%, var(--bg) 100%);
+}
+.hero-photo .hero-lead { color: var(--muted); }
+.hero-photo .grad { background: linear-gradient(95deg, #A9C6BE 0%, #8CC2CC 40%, #739DA6 65%, #C9AD8D 100%); -webkit-background-clip: text; background-clip: text; }
+.hero-photo .kicker { color: #A9C6BE; }
+.hero-photo .kicker i { color: #C9AD8D; }
+.hero-photo .spark { color: #A9C6BE; }
+.hero-photo .pill-solid { background: #F7F4EC; color: #07131B; border-color: #F7F4EC; }
+.hero-photo .pill-btn:not(.pill-solid) { background: rgba(7, 19, 27, 0.35); backdrop-filter: blur(6px); }
+
+.profile-card {
+  display: flex; align-items: center; gap: 16px; margin-bottom: 6px;
+  padding: 14px 24px 14px 14px; border-radius: 24px;
+  background: rgba(7, 19, 27, 0.55); border: 1px solid rgba(229, 233, 229, 0.22);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+.profile-card img {
+  width: 84px; height: 84px; border-radius: 50%; object-fit: cover;
+  box-shadow: 0 0 0 2px #A9C6BE, 0 0 22px rgba(115, 157, 166, 0.55);
+}
+.profile-card .signature { font-size: 30px; color: #F7F4EC; }
+.profile-card .sign-note { margin-top: 4px; }
+.open-dot { display: flex; align-items: center; gap: 7px; margin-top: 8px; font-size: 12px; color: #A9C6BE; }
+.open-dot::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #6EE7B7; box-shadow: 0 0 8px #6EE7B7; }
+
+@media (max-width: 1020px) {
+  .hero-photo { min-height: 0; padding: 70px 0 50px; }
+  .hero-photo .hero-inner { grid-template-columns: 1fr; gap: 36px; }
+  .hero-bg img { object-position: 74% 50%; }
+  .hero-bg::after {
+    background: linear-gradient(180deg, rgba(7, 19, 27, 0.9) 0%, rgba(7, 19, 27, 0.72) 45%, rgba(7, 19, 27, 0.45) 75%, var(--bg) 100%);
+  }
+  .profile-card { justify-self: start; }
+}
+@media (max-width: 640px) {
+  .hero-photo { padding: 44px 0 40px; }
+  .profile-card { width: 100%; padding-right: 16px; }
+  .profile-card img { width: 68px; height: 68px; }
+  .profile-card .signature { font-size: 24px; }
+}
