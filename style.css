@@ -754,3 +754,5 @@ a.contact-row:hover { border-color: var(--seaglass); }
 }
 @keyframes ctaShine { 0%, 55% { left: -60%; } 100% { left: 130%; } }
 @media (prefers-reduced-motion: reduce) { .side-cta, .side-cta::after { animation: none; } }
+/* Bigger Let's Talk text in the sidebar */
+.side-cta { font-size: 16px; padding: 12px 18px; letter-spacing: .01em; }
