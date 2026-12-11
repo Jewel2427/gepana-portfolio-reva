@@ -789,3 +789,6 @@ a.contact-row:hover { border-color: var(--seaglass); }
   .tool-track li[aria-hidden="true"] { display: none; }
   .tool-marquee { -webkit-mask-image: none; mask-image: none; }
 }
+/* Logos without the glass tiles */
+.tile-logo { background: none; border-color: transparent; box-shadow: none; padding: 8px; }
+.tool-tiles li:hover .tile-logo { border-color: transparent; box-shadow: none; transform: translateY(-3px) scale(1.06); }
