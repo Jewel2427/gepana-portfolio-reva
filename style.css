@@ -604,3 +604,19 @@ a.contact-row:hover { border-color: var(--seaglass); }
   font-family: "Oswald", "Arial Narrow", sans-serif; font-size: 21px; font-weight: 500;
   letter-spacing: .02em; line-height: 1.2;
 }
+
+/* TOP NAVIGATION BAR on laptops and desktops, next to the sidebar */
+@media (min-width: 1021px) {
+  html { scroll-padding-top: 84px; }
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    padding: 14px 32px;
+    background: rgba(7, 19, 27, 0.78); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .menu-btn { display: none; }
+}
+@media (max-width: 1020px) {
+  .topbar .nav-cta { display: none; }
+}
