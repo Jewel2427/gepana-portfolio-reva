@@ -733,3 +733,24 @@ a.contact-row:hover { border-color: var(--seaglass); }
   .float-social a { background: rgba(9, 22, 27, 0.15); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); box-shadow: none; border-color: rgba(169, 198, 190, 0.28); }
   .float-social a:hover { background: rgba(9, 22, 27, 0.45); }
 }
+
+/* Eye-catching Let's Talk in the sidebar: gradient fill, pulsing glow and a light sweep */
+.side-cta {
+  position: relative; overflow: hidden; isolation: isolate;
+  background: var(--grad); color: #07131B; border-color: transparent; font-weight: 700;
+  box-shadow: 0 0 0 1px rgba(169, 198, 190, 0.55), 0 0 18px rgba(140, 194, 204, 0.45);
+  animation: ctaPulse 2.6s ease-in-out infinite;
+  transition: transform .2s ease;
+}
+.side-cta::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 45%; z-index: -1;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+  transform: skewX(-20deg); animation: ctaShine 3.4s ease-in-out infinite; pointer-events: none;
+}
+.side-cta:hover { transform: translateY(-2px); background: var(--grad); color: #07131B; }
+@keyframes ctaPulse {
+  0%, 100% { box-shadow: 0 0 0 1px rgba(169, 198, 190, 0.55), 0 0 14px rgba(140, 194, 204, 0.45); }
+  50% { box-shadow: 0 0 0 1px rgba(169, 198, 190, 0.55), 0 0 26px rgba(140, 194, 204, 0.45), 0 0 48px rgba(140, 194, 204, 0.45); }
+}
+@keyframes ctaShine { 0%, 55% { left: -60%; } 100% { left: 130%; } }
+@media (prefers-reduced-motion: reduce) { .side-cta, .side-cta::after { animation: none; } }
