@@ -654,33 +654,28 @@ a.contact-row:hover { border-color: var(--seaglass); }
 .side-cta { padding: 9px 18px; }
 .side-social a { width: 32px; height: 32px; }
 
-/* Sidebar profile, take 2: dashboard-style card with a house-photo cover */
+
+/* Sidebar profile, take 3: a big photo, with name, role and status as plain text below (no card) */
 .side-brand {
-  position: relative; overflow: hidden; align-items: center;
-  padding: 0 14px 16px; margin-bottom: 12px; border-radius: 18px;
-  background: rgba(169, 198, 190, 0.05); border: 1px solid var(--line);
+  display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0;
+  padding: 0; margin: 0 0 14px; border: 0; border-radius: 0; background: none; box-shadow: none;
 }
-.side-cover {
-  display: block; align-self: stretch; height: 70px; margin: 0 -14px;
-  background:
-    linear-gradient(180deg, rgba(7, 19, 27, 0) 30%, rgba(7, 19, 27, 0.65) 100%),
-    url("assets/img/hero-home.jpg?v=1") 70% 55% / cover;
-}
+.side-brand:hover .side-photo img { transform: scale(1.03); }
 .side-photo {
-  width: 78px; height: 78px; margin-top: -39px; padding: 3px;
-  background: var(--bg-2); box-shadow: 0 0 0 1px var(--line-strong), 0 10px 24px rgba(0, 0, 0, 0.35);
+  display: block; width: 100%; height: 200px; margin: 0; padding: 0;
+  border-radius: 18px; overflow: hidden; background: none;
+  border: 1px solid var(--line-strong); box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
 }
-.side-brand .side-photo img { box-shadow: none; }
+.side-brand .side-photo img {
+  width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%;
+  border-radius: 0; box-shadow: none; transition: transform .4s ease;
+}
 .side-name {
-  display: block; margin-top: 10px; font-family: var(--display); font-size: 14.5px; font-weight: 600;
-  line-height: 1.3; color: var(--text); letter-spacing: 0;
+  display: block; margin-top: 14px; font-family: var(--display); font-size: 15.5px; font-weight: 600;
+  line-height: 1.3; color: var(--text);
 }
-.side-brand small { margin-top: 3px; font-size: 12px; letter-spacing: 0; text-transform: none; color: var(--muted); }
-.side-brand .open-dot {
-  margin-top: 12px; padding: 4px 11px; border-radius: 999px; font-size: 11.5px;
-  background: rgba(110, 231, 183, 0.08); border: 1px solid rgba(110, 231, 183, 0.28); color: #A7F3D0;
-}
-.side-brand .open-dot::before { width: 7px; height: 7px; }
-[data-theme="light"] .side-brand { background: #FFFFFF; box-shadow: 0 8px 24px rgba(24, 54, 74, 0.08); }
-[data-theme="light"] .side-photo { background: #FFFFFF; }
-[data-theme="light"] .sidebar .side-brand .open-dot { background: rgba(16, 185, 129, 0.1); border-color: rgba(16, 185, 129, 0.3); color: #047857; }
+.side-brand small { display: block; margin-top: 3px; font-size: 12.5px; letter-spacing: 0; text-transform: none; color: var(--muted); }
+.side-brand .open-dot { justify-content: center; margin-top: 8px; padding: 0; background: none; border: 0; font-size: 12px; }
+.side-label { margin-top: 4px; }
+.side-links a { padding: 7px 14px; }
+[data-theme="light"] .side-photo { box-shadow: 0 14px 30px rgba(24, 54, 74, 0.16); }
