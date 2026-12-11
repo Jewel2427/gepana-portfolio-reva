@@ -653,3 +653,34 @@ a.contact-row:hover { border-color: var(--seaglass); }
 .side-theme { padding: 8px 14px; }
 .side-cta { padding: 9px 18px; }
 .side-social a { width: 32px; height: 32px; }
+
+/* Sidebar profile, take 2: dashboard-style card with a house-photo cover */
+.side-brand {
+  position: relative; overflow: hidden; align-items: center;
+  padding: 0 14px 16px; margin-bottom: 12px; border-radius: 18px;
+  background: rgba(169, 198, 190, 0.05); border: 1px solid var(--line);
+}
+.side-cover {
+  display: block; align-self: stretch; height: 70px; margin: 0 -14px;
+  background:
+    linear-gradient(180deg, rgba(7, 19, 27, 0) 30%, rgba(7, 19, 27, 0.65) 100%),
+    url("assets/img/hero-home.jpg?v=1") 70% 55% / cover;
+}
+.side-photo {
+  width: 78px; height: 78px; margin-top: -39px; padding: 3px;
+  background: var(--bg-2); box-shadow: 0 0 0 1px var(--line-strong), 0 10px 24px rgba(0, 0, 0, 0.35);
+}
+.side-brand .side-photo img { box-shadow: none; }
+.side-name {
+  display: block; margin-top: 10px; font-family: var(--display); font-size: 14.5px; font-weight: 600;
+  line-height: 1.3; color: var(--text); letter-spacing: 0;
+}
+.side-brand small { margin-top: 3px; font-size: 12px; letter-spacing: 0; text-transform: none; color: var(--muted); }
+.side-brand .open-dot {
+  margin-top: 12px; padding: 4px 11px; border-radius: 999px; font-size: 11.5px;
+  background: rgba(110, 231, 183, 0.08); border: 1px solid rgba(110, 231, 183, 0.28); color: #A7F3D0;
+}
+.side-brand .open-dot::before { width: 7px; height: 7px; }
+[data-theme="light"] .side-brand { background: #FFFFFF; box-shadow: 0 8px 24px rgba(24, 54, 74, 0.08); }
+[data-theme="light"] .side-photo { background: #FFFFFF; }
+[data-theme="light"] .sidebar .side-brand .open-dot { background: rgba(16, 185, 129, 0.1); border-color: rgba(16, 185, 129, 0.3); color: #047857; }
