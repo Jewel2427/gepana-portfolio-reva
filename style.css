@@ -697,3 +697,9 @@ a.contact-row:hover { border-color: var(--seaglass); }
 .side-brand::before { width: 230px; height: 230px; top: -18px; }
 .side-sign { font-size: 24px; }
 .side-brand small { white-space: nowrap; letter-spacing: .15em; }
+
+/* Signature and tagline sit below the photo, not over it */
+.side-brand { padding-top: 0; margin-bottom: 12px; }
+.side-photo { width: 172px; height: 172px; padding: 10px; }
+.side-sign { margin-top: 10px; text-shadow: 0 0 18px rgba(169, 198, 190, 0.3); }
+[data-theme="light"] .side-sign { text-shadow: none; }
