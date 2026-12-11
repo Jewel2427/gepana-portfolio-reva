@@ -524,7 +524,7 @@ a.contact-row:hover { border-color: var(--seaglass); }
 .hero-photo .hero-inner { align-items: stretch; }
 .hero-photo .hero-copy { display: flex; flex-direction: column; }
 .hero-bottom { margin-top: auto; padding-top: clamp(56px, 12vh, 140px); }
-.hero-photo .profile-card { align-self: end; }
+.hero-photo .profile-card { align-self: start; margin-top: 4px; }
 @media (max-width: 1020px) {
   .hero-bottom { padding-top: 48px; }
 }
