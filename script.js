@@ -40,3 +40,23 @@ menuBtn.addEventListener('click', () => setMenu(!document.body.classList.contain
 document.querySelector('.side-scrim').addEventListener('click', () => setMenu(false));
 document.querySelectorAll('.sidebar a[href^="#"]').forEach(a => a.addEventListener('click', () => setMenu(false)));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+// Retractable sidebar on laptops and desktops (choice is remembered on this device)
+(() => {
+  const root = document.documentElement;
+  const btn = document.querySelector(".collapse-btn");
+  if (!btn) return;
+  document.querySelectorAll(".side-links a").forEach((a) => a.setAttribute("title", a.textContent.trim()));
+  const sync = () => {
+    const collapsed = root.classList.contains("side-collapsed");
+    btn.setAttribute("aria-expanded", collapsed ? "false" : "true");
+    btn.setAttribute("aria-label", collapsed ? "Expand sidebar" : "Collapse sidebar");
+    btn.setAttribute("title", collapsed ? "Expand sidebar" : "Collapse sidebar");
+  };
+  sync();
+  btn.addEventListener("click", () => {
+    const collapsed = root.classList.toggle("side-collapsed");
+    try { localStorage.setItem("sidebar", collapsed ? "collapsed" : "open"); } catch (e) {}
+    sync();
+  });
+})();

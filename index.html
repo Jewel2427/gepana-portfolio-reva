@@ -9,17 +9,24 @@
   <meta property="og:description" content="Accurate records, organized files and on-time admin and bookkeeping support for real estate and property businesses.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#07131B">
+  <script>
+    // Apply the saved sidebar choice before the page draws, so it doesn't jump
+    try { if (localStorage.getItem('sidebar') === 'collapsed') document.documentElement.classList.add('side-collapsed'); } catch (e) {}
+  </script>
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Great+Vibes&family=Oswald:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=24">
+  <link rel="stylesheet" href="style.css?v=25">
 </head>
 <body>
 
   <!-- Top navigation bar (on phones and tablets it also opens the sidebar) -->
   <header class="topbar">
-    <a class="brand" href="#top" aria-label="Back to top"><span class="brand-mark">JG</span><span class="brand-name">Jewel Gepana</span></a>
+    <div class="topbar-left">
+      <button class="collapse-btn" type="button" aria-controls="sidebar" aria-expanded="true" aria-label="Collapse sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M9 4v16M15.5 10l-2 2 2 2"/></svg></button>
+      <a class="brand" href="#top" aria-label="Back to top"><span class="brand-mark">JG</span><span class="brand-name">Jewel Gepana</span></a>
+    </div>
     <nav class="top-nav" aria-label="Page sections">
       <ul class="nav-links">
         <li><a href="#top" class="active">Home</a></li>
@@ -321,6 +328,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=5"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>
