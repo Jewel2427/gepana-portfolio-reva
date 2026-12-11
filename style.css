@@ -792,3 +792,7 @@ a.contact-row:hover { border-color: var(--seaglass); }
 /* Logos without the glass tiles */
 .tile-logo { background: none; border-color: transparent; box-shadow: none; padding: 8px; }
 .tool-tiles li:hover .tile-logo { border-color: transparent; box-shadow: none; transform: translateY(-3px) scale(1.06); }
+/* Bigger logos, no name labels */
+.tile-logo { width: 86px; height: 86px; padding: 6px; }
+.tile-icon svg { width: 52px; height: 52px; }
+.tool-track li { width: 116px; gap: 0; }
