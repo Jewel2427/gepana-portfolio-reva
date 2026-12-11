@@ -590,3 +590,10 @@ a.contact-row:hover { border-color: var(--seaglass); }
 .side-brand { padding-top: 0; margin-bottom: 12px; }
 .side-photo { width: 172px; height: 172px; padding: 10px; }
 .side-sign { margin-top: 10px; text-shadow: 0 0 18px rgba(169, 198, 190, 0.3); }
+
+/* Sidebar name in the site's heading font instead of a script */
+.side-sign {
+  margin-top: 14px; font-family: var(--display); font-size: 16px; font-weight: 600;
+  letter-spacing: .01em; line-height: 1.25; color: var(--ivory); text-shadow: none;
+}
+.side-brand small { margin-top: 5px; }
