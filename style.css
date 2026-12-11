@@ -768,3 +768,8 @@ a.contact-row:hover { border-color: var(--seaglass); }
 .tile-icon svg { width: 30px; height: 30px; fill: none; stroke: #18364A; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .tool-tiles li:hover .tile-logo { border-color: #FFFFFF; box-shadow: 0 0 24px rgba(169, 198, 190, 0.45); transform: translateY(-2px); }
 .tile-logo { transition: box-shadow .2s, transform .2s; }
+/* Logos on a see-through background (no white tile) */
+.tile-logo { background: transparent; border-color: transparent; box-shadow: none; padding: 4px; }
+.tile-logo img { filter: drop-shadow(0 0 1px rgba(247, 244, 236, 0.55)) drop-shadow(0 2px 8px rgba(0, 0, 0, 0.35)); }
+.tile-icon svg { width: 36px; height: 36px; stroke: var(--seaglass); }
+.tool-tiles li:hover .tile-logo { border-color: transparent; box-shadow: none; transform: translateY(-3px) scale(1.06); }
