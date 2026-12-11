@@ -598,8 +598,9 @@ a.contact-row:hover { border-color: var(--seaglass); }
 }
 .side-brand small { margin-top: 5px; }
 
-/* Sidebar name: tall, elegant serif */
+
+/* Sidebar name: clean, narrow, bold */
 .side-sign {
-  font-family: "Cormorant Garamond", Georgia, serif; font-size: 21px; font-weight: 700;
-  letter-spacing: 0; line-height: 1.1;
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 23px; font-weight: 700;
+  letter-spacing: .005em; line-height: 1.1;
 }
