@@ -773,3 +773,11 @@ a.contact-row:hover { border-color: var(--seaglass); }
 .tile-logo img { filter: drop-shadow(0 0 1px rgba(247, 244, 236, 0.55)) drop-shadow(0 2px 8px rgba(0, 0, 0, 0.35)); }
 .tile-icon svg { width: 36px; height: 36px; stroke: var(--seaglass); }
 .tool-tiles li:hover .tile-logo { border-color: transparent; box-shadow: none; transform: translateY(-3px) scale(1.06); }
+/* Logos inside the glass tiles */
+.tile-logo {
+  padding: 11px; border: 1px solid var(--line-strong);
+  background: radial-gradient(circle at 30% 25%, rgba(169, 198, 190, 0.18), rgba(11, 30, 42, 0.8) 70%);
+  box-shadow: 0 0 16px rgba(115, 157, 166, 0.15);
+}
+.tile-icon svg { width: 30px; height: 30px; }
+.tool-tiles li:hover .tile-logo { border-color: var(--seaglass); box-shadow: 0 0 24px rgba(115, 157, 166, 0.4); transform: translateY(-2px); }
