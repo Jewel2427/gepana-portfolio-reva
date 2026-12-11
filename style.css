@@ -599,8 +599,8 @@ a.contact-row:hover { border-color: var(--seaglass); }
 .side-brand small { margin-top: 5px; }
 
 
-/* Sidebar name: clean, narrow, bold */
+/* Sidebar name: Oswald, tall and narrow */
 .side-sign {
-  font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 23px; font-weight: 700;
-  letter-spacing: .005em; line-height: 1.1;
+  font-family: "Oswald", "Arial Narrow", sans-serif; font-size: 21px; font-weight: 500;
+  letter-spacing: .02em; line-height: 1.2;
 }
