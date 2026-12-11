@@ -29,22 +29,6 @@ function setActive() {
 window.addEventListener('scroll', setActive, { passive: true });
 setActive();
 
-// Light / dark switch (choice is remembered on this device)
-const root = document.documentElement;
-const toggles = document.querySelectorAll('.theme-toggle');
-const themeMeta = document.querySelector('meta[name="theme-color"]');
-function applyTheme(light) {
-  if (light) root.setAttribute('data-theme', 'light'); else root.removeAttribute('data-theme');
-  themeMeta.setAttribute('content', light ? '#F7F4EC' : '#07131B');
-  toggles.forEach(t => t.setAttribute('aria-label', light ? 'Switch to dark version' : 'Switch to light version'));
-}
-applyTheme(root.getAttribute('data-theme') === 'light');
-toggles.forEach(t => t.addEventListener('click', () => {
-  const light = root.getAttribute('data-theme') !== 'light';
-  applyTheme(light);
-  try { localStorage.setItem('theme', light ? 'light' : 'dark'); } catch (e) {}
-}));
-
 // Sidebar opens as a drawer on phones and tablets
 const menuBtn = document.querySelector('.menu-btn');
 function setMenu(open) {
