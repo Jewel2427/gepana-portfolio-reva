@@ -727,3 +727,9 @@ a.contact-row:hover { border-color: var(--seaglass); }
   .float-social a { background: rgba(9, 22, 27, 0.38); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: 0 0 14px rgba(115, 157, 166, 0.22); }
   .float-social a:hover { background: rgba(9, 22, 27, 0.6); }
 }
+
+/* Even more transparent contact bubbles */
+@media (min-width: 1021px) {
+  .float-social a { background: rgba(9, 22, 27, 0.15); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); box-shadow: none; border-color: rgba(169, 198, 190, 0.28); }
+  .float-social a:hover { background: rgba(9, 22, 27, 0.45); }
+}
