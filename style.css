@@ -518,3 +518,13 @@ a.contact-row:hover { border-color: var(--seaglass); }
   .profile-card img { width: 68px; height: 68px; }
   .profile-card .signature { font-size: 24px; }
 }
+
+/* Hero: headline and intro up top, buttons and stats lower down, so the photo shows between them */
+.hero-photo { align-items: stretch; }
+.hero-photo .hero-inner { align-items: stretch; }
+.hero-photo .hero-copy { display: flex; flex-direction: column; }
+.hero-bottom { margin-top: auto; padding-top: clamp(56px, 12vh, 140px); }
+.hero-photo .profile-card { align-self: end; }
+@media (max-width: 1020px) {
+  .hero-bottom { padding-top: 48px; }
+}
